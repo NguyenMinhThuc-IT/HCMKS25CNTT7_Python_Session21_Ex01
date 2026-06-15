@@ -1,0 +1,7 @@
+2026-06-15 19:37:01 - INFO - Deposit successful: +100000 VND. Current Balance: 100000
+2026-06-15 19:37:07 - ERROR - InsufficientBalanceError: Attempted to transfer 222222 VND with balance 100000 VND.
+2026-06-15 19:37:27 - INFO - Transfer successful: -22222 VND to 0909090909. Current Balance: 77778
+2026-06-15 19:37:30 - INFO - Balance checked. Current Balance: 77778
+2026-06-15 19:37:34 - INFO - Deposit successful: +11111111 VND. Current Balance: 11188889
+2026-06-15 19:37:45 - INFO - Transfer successful: -122222 VND to 0987625222. Current Balance: 11066667
+2026-06-15 19:38:07 - INFO - System shutdown
